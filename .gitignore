@@ -1,0 +1,22 @@
+cat << 'EOF' > .gitignore
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit secrets or MongoDB URIs)
+.env
+.env.local
+.env.*.local
+
+# TypeScript build output
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# macOS system files
+.DS_Store
+EOF
